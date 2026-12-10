@@ -44,6 +44,7 @@
 <iframe id="app" title="Vận hành FCBVN" allow="geolocation; camera; microphone; clipboard-read; clipboard-write; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe>
 <button id="cai" class="hidden">⬇ Cài app FCBVN</button>
 <script>
+if (location.protocol === 'http:' && location.hostname !== 'localhost') location.replace('https://' + location.host + location.pathname + location.search);
 // ===== Cấu hình: link chính app Vận hành (Apps Script) =====
 var APP_URL = 'https://script.google.com/a/macros/fcbvn.vn/s/AKfycbzk7Rn2mFKDmzVHGfiI2vyiSKmy2BcqJiBfN-IfHpCjY5KGgNatzBM9bsd1Gn6_PpfO/exec';
 var CHO_TOI_DA = 45000;   // ms chờ app báo "đã sẵn sàng" trước khi hiện nút dự phòng
